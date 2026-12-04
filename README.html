@@ -1,7 +1,10 @@
-<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>راهنمای ویرایش متن فارسی با farsi-text</title><style>@font-face{font-family:Vazirmatn;src:url("assets/fonts/Vazirmatn.woff2") format("woff2");font-weight:100 900;font-display:swap}body{font:1.05rem/1.95 Vazirmatn,sans-serif;color:#143a49;max-width:54rem;margin:auto;padding:1.5rem}h2{margin-top:2.5rem;border-bottom:1px solid #acc9c6;color:#145955}a{color:#006979}img{display:block;width:100%;aspect-ratio:2.67;object-fit:cover}pre{direction:ltr;text-align:left;overflow:auto;background:#eff5f5;padding:.9rem;border-radius:.5rem}blockquote{margin-inline:0;border-inline-start:3px solid #aa802f;padding-inline:1rem}td,th{padding:.35rem;border-bottom:1px solid #dbe4e5}</style><main><h1 id="ویرایش-متن-فارسی-با-farsi-text">ویرایش متن فارسی با
+<!doctype html><html lang="fa" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>راهنمای ویرایش متن فارسی با farsi-text</title><style>@font-face{font-family:Vazirmatn;src:url("assets/fonts/Vazirmatn.woff2") format("woff2");font-weight:100 900;font-display:swap}body{font:1.05rem/1.95 Vazirmatn,sans-serif;color:#143a49;max-width:54rem;margin:auto;padding:1.5rem}h2{margin-top:2.5rem;border-bottom:1px solid #acc9c6;color:#145955}a{color:#006979}img{display:block;width:100%;aspect-ratio:2.67;object-fit:cover}img[src$="release-v2.4.0.webp"]{aspect-ratio:auto;height:auto}pre{direction:ltr;text-align:left;overflow:auto;background:#eff5f5;padding:.9rem;border-radius:.5rem}blockquote{margin-inline:0;border-inline-start:3px solid #aa802f;padding-inline:1rem}td,th{padding:.35rem;border-bottom:1px solid #dbe4e5}</style><main><h1 id="ویرایش-متن-فارسی-با-farsi-text">ویرایش متن فارسی با
 farsi-text</h1>
-<p><img style="aspect-ratio:auto;height:auto" src="./assets/release-v2.4.0.webp" alt="روند بازنویسی در farsi-text نسخهٔ ۲٫۴٫۰: سه نسخهٔ متن، گزارش تغییرها و پیشنهادهای لحن"></p>
-<p><strong><a href="https://github.com/sdaryan/farsi-text/releases/tag/v2.4.0">دانلود نسخهٔ ۲٫۴٫۰ از صفحهٔ انتشار در گیت‌هاب</a></strong></p>
+<p><img src="./assets/release-v2.5.0.webp"
+alt="روند بازنویسی در farsi-text نسخهٔ ۲٫۵٫۰: سه نسخهٔ متن، گزارش تغییرها و پیشنهادهای لحن" /></p>
+<p><strong><a
+href="https://github.com/sdaryan/farsi-text/releases/tag/v2.5.0">صفحهٔ
+انتشار نسخهٔ ۲٫۵٫۰ در گیت‌هاب</a></strong></p>
 <p><img src="./assets/banner-writing.webp"
 alt="بنر farsi-text با نشان قلم و کتاب و شعار «نگارش فارسی و اصلاح متون»" /></p>
 <p><code>farsi-text</code> یک مهارت برای دستیارهای هوش مصنوعی است. متن
@@ -12,7 +15,7 @@ alt="بنر farsi-text با نشان قلم و کتاب و شعار «نگارش
 <p><strong>طراحی مهارت توسط <a href="https://github.com/sdaryan">سیاوش
 کردی داریان</a></strong><br />
 <strong>بهینه‌شده برای کلاد (Claude) و چت‌جی‌پی‌تی (ChatGPT)</strong></p>
-<p>نسخهٔ <code>2.4.0</code> · <a href="./LICENSE">مجوز MIT</a> · <a
+<p>نسخهٔ <code>2.5.0</code> · <a href="./LICENSE">مجوز MIT</a> · <a
 href="./README.html">نمایش آفلاین با قلم وزیرمتن</a></p>
 <p>اگر نخستین بار از این مهارت استفاده می‌کنید، از <a
 href="#راهنمای-نصب">راهنمای نصب</a> شروع کنید.</p>
@@ -43,7 +46,14 @@ alt="تبدیل پیش‌نویس به متن فارسی ویرایش‌شده �
 و شواهد، در صورت‌جلسه تفاوت پیشنهاد و مصوبه، و در متن حقوقی موارد نیازمند
 توافق حفظ می‌شود.</li>
 </ul>
-<h2 id="تازه-در-نسخهٔ-۲۴">تازه در نسخهٔ ۲٫۴</h2>
+<h2 id="تازه-در-نسخهٔ-۲۵">تازه در نسخهٔ ۲٫۵</h2>
+<p>برای انتشار، علاوه بر بازنویسی می‌توانید رسم‌الخط و جهت متن را بررسی
+کنید، پیش‌نمایش پاک‌سازی بگیرید یا فایل Word و PDF را پیش از تحویل بسنجید.
+<a href="./references/publication.md">راهنمای ابزارها و مسیر انتشار</a>
+شامل دستورهای قابل کپی و محدودیت‌های هر بررسی است. برای دستیار بدون
+دسترسی به پوشه‌ها از <a href="./universal/farsi-text.md">نسخهٔ
+تک‌فایلی</a> استفاده کنید.</p>
+<h3 id="ابزار-بررسی-فاصلهها">ابزار بررسی فاصله‌ها</h3>
 <p><a href="./references/word-choice.md">راهنمای انتخاب واژه برای
 مخاطب</a> با مثال نشان می‌دهد کجا ساده‌کردن متن ممکن است معنای یک اصطلاح
 یا نام یک دکمه را عوض کند.</p>
@@ -106,7 +116,7 @@ nvm use --lts</code></pre>
 <p>اگر <code>nvm</code> ندارید، دستور نصب مناسب سیستم خود را از <a
 href="https://nodejs.org/en/download">راهنمای رسمی Node.js</a> بگیرید.
 پس از نصب، ترمینال تازه‌ای باز کنید و نسخه‌ها را دوباره بررسی کنید. پایتون
-فقط برای ابزار اختیاری بررسی فاصله‌هاست.</p>
+فقط برای اجرای اسکریپت‌های اختیاری لازم است.</p>
 <p><strong>۲. مهارت را نصب کنید.</strong> در ترمینالِ <strong>پروژه‌ای که
 می‌خواهید در آن بنویسید</strong>، دستور زیر را اجرا کنید و دستیار خود را
 از منو انتخاب کنید:</p>
@@ -124,7 +134,7 @@ href="https://nodejs.org/en/download">راهنمای رسمی Node.js</a> بگی
 <p><strong>GitHub Copilot</strong></p>
 <pre class="sh"><code>npx skills add sdaryan/farsi-text --skill farsi-text -a github-copilot</code></pre>
 <p>دستورهای بالا از نسخهٔ جاری مخزن نصب می‌کنند. برای نصب دقیق نسخهٔ
-۲٫۴٫۰، از ZIP نسخه‌دار استفاده کنید. مقصد پیش‌فرض همین پروژه است؛ برای نصب
+۲٫۵٫۰، از ZIP نسخه‌دار استفاده کنید. مقصد پیش‌فرض همین پروژه است؛ برای نصب
 در سطح حساب کاربری، <code>-g</code> را به انتهای دستور نصب اضافه
 کنید.</p>
 <p><strong>۳. نصب را بررسی کنید.</strong> برای نصب پروژه‌ای، در همان پوشه
@@ -140,8 +150,8 @@ href="https://github.com/vercel-labs/skills/blob/main/docs/agents.md">شناسه
 <h3 id="نصب-دستی-از-فایل-zip-بدون-git">نصب دستی از فایل ZIP (بدون
 Git)</h3>
 <ol type="1">
-<li>بستهٔ <code>farsi-text-github-v2.4.0.zip</code> یا
-<code>farsi-text-v2.4.0.zip</code> را از حالت فشرده خارج کنید. اگر از
+<li>بستهٔ <code>farsi-text-github-v2.5.0.zip</code> یا
+<code>farsi-text-v2.5.0.zip</code> را از حالت فشرده خارج کنید. اگر از
 صفحهٔ مخزن در گیت‌هاب دانلود می‌کنید، گزینهٔ <strong>Code → Download
 ZIP</strong> را بزنید.</li>
 <li>در فایل‌های استخراج‌شده، پوشه‌ای را پیدا کنید که <code>SKILL.md</code>
@@ -327,8 +337,13 @@ href="#شروع-سریع">شروع سریع</a> را امتحان کنید.</p>
 ├── LICENSE
 ├── README.html       # نسخهٔ راست‌به‌چپ با قلم وزیرمتن
 ├── assets/           # سه تصویر و پوشهٔ قلم
-├── scripts/check_spacing.py
+├── QA-fa.md          # گزارش ده نمونه و بازبینی
+├── scripts/          # ابزارهای اختیاری متن، سند و قلم
+├── tests/            # آزمون‌ها و نمونه‌های پذیرش
+├── licenses/         # اعلان حقوق ابزارهای اقتباسی
+├── universal/        # نسخهٔ تک‌فایلی برای چت
 └── references/
+    ├── publication.md
     ├── word-choice.md
     ├── change-notes.md
     ├── close-reading.md
@@ -397,6 +412,8 @@ href="./references/review-cases.md">محک‌های تحریریه</a></td>
 </tbody>
 </table>
 <h2 id="مجوز">مجوز</h2>
+<p>کدهای اقتباس‌شده با <a href="./licenses/imported-tools.txt">اعلان مجوز
+مستقل</a> همراه‌اند.</p>
 <p>قلم وزیرمتن با <a href="./assets/fonts/OFL.txt">مجوز SIL Open Font
 License</a> توزیع می‌شود. گیت‌هاب README را با قلم رابط خودش نشان می‌دهد؛
 برای دیدن متن با وزیرمتن، پس از استخراج بسته، <code>README.html</code>
