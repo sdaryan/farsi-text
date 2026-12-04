@@ -41,6 +41,31 @@ git clone https://github.com/sdaryan/farsi-text.git
 
 **درخواست صریح بر پیش‌فرض مقدم است.** «رسمی‌ترش کن» یعنی لحن رسمی همین حالا اعمال شود. «فقط غلط‌گیری» یعنی یک نسخه با کمترین دست‌کاری. اگر گزارش و پیشنهاد هم نمی‌خواهید، بنویسید «فقط متن نهایی».
 
+## ساختار فایل‌های مخزن
+
+```text
+farsi-text/
+├── README.md
+├── SKILL.md
+├── LICENSE
+└── references/
+    ├── change-notes.md
+    ├── close-reading.md
+    ├── congratulations.md
+    ├── correspondence-cases.md
+    ├── digital.md
+    ├── genres.md
+    ├── grammar.md
+    ├── official-letters.md
+    ├── orthography.md
+    ├── personal-letters.md
+    ├── prose.md
+    ├── research-desk.md
+    ├── review-cases.md
+    ├── tone-lab.md
+    └── tones.md
+```
+
 ## راهنماهای پروژه
 
 نقطهٔ شروع، [SKILL.md](./SKILL.md) است. این فایل مشخص می‌کند دستیار برای هر متن کدام راهنمای پوشهٔ [references/](./references/) را بخواند. همهٔ راهنماها فایل Markdown هستند؛ مثلاً راهنمای متن دیجیتال دربارهٔ نگارش متن دوجهته است، نه یک ابزار تغییر چیدمان صفحه.
