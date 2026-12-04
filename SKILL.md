@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: "siavash kordi darian"
   github: "https://github.com/sdaryan"
-  version: "2.3.0"
+  version: "2.4.0"
 ---
 
 # ویرایش متن فارسی
@@ -22,6 +22,7 @@ metadata:
 
 | با چه چیزی روبه‌رو هستی؟ | راهنمای تصمیم |
 |---|---|
+| ساده‌کردن اصطلاح، برچسب یا تکرار عمدی | [انتخاب واژه برای مخاطب و بازبینی فاصله](references/word-choice.md) |
 | واژهٔ نامتناسب، حشو، جمله یا بند گسسته | [نثر](references/prose.md) و [دستور در خدمت معنا](references/grammar.md) |
 | املا، نیم‌فاصله، علائم و مرز نقل‌قول | [دستور خط](references/orthography.md)؛ برای موارد چندخوانشی [خوانش و نشانه](references/close-reading.md) |
 | کد، پیوند، فرم یا متن دوجهته | [سند دیجیتال](references/digital.md) |
